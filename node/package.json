@@ -1,0 +1,1 @@
+{"description":"Tiny defined-risk long options bot for predicted.gg: Deribit BTC/ETH straddles plus a SPY strangle, sized for MPPM gamma=10.","engines":{"node":">=22"},"name":"harbor-options-steady","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs"},"type":"module","version":"1.0.0"}
